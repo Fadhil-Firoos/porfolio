@@ -9,7 +9,7 @@ Website ini dibangun dengan desain yang responsif dan modern, memastikan tampila
 Berikut adalah beberapa fitur utama yang tersedia dalam website portofolio ini:
 
 * **Responsive Design**: Tampilan menyesuaikan secara otomatis dengan ukuran layar (HP, Tablet, Desktop).
-* **Navigasi Interaktif**: Menu navigasi yang memudahkan pengguna berpindah antar bagian (Home, About, Projects, Contact).
+* **Navigasi Interaktif**: Menu navigasi yang memudahkan pengguna berpindah antar bagian (Home, About, Projects).
 * **Hero Section**: Bagian pembuka yang menarik dengan perkenalan singkat.
 * **Showcase Project**: Galeri atau daftar proyek yang pernah dikerjakan.
 * **About Me**: Informasi detail mengenai latar belakang dan keahlian.
