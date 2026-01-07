@@ -13,7 +13,6 @@ Berikut adalah beberapa fitur utama yang tersedia dalam website portofolio ini:
 * **Hero Section**: Bagian pembuka yang menarik dengan perkenalan singkat.
 * **Showcase Project**: Galeri atau daftar proyek yang pernah dikerjakan.
 * **About Me**: Informasi detail mengenai latar belakang dan keahlian.
-* **Social Media Links**: Tautan langsung ke profil profesional (LinkedIn, GitHub, dll).
 
 ## 🛠️ Teknologi yang Digunakan
 
