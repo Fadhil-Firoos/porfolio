@@ -1,0 +1,37 @@
+.card {
+    width: 25rem !important;
+}
+
+#about {
+    max-width: 70%;
+}
+
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,0.175) !important;
+    cursor: pointer;
+}
+
+
+.card-hover .card-img-top {
+    transition: transform 0.3s ease;
+}
+.card-hover:hover .card-img-top {
+    transform: scale(1.02);
+}
+
+
+
+@media only screen and (max-width: 991px) {
+    .card {
+        width: auto !important;
+    }
+
+    #about {
+        max-width: 90%;
+    }
+}

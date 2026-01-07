@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Portfolio | Fadhil Firoos</title>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top" id="nav-portfolio">
+        <div class="container">
+            <a class="navbar-brand fs-3 fw-bold" href="#">Fadhil Firoos</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#triggerId">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="triggerId">
+                <ul class="navbar-nav ms-auto"> 
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#about">About</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main data-bs-spy="scroll" 
+        data-bs-target="#nav-portfolio" 
+        data-bs-offset="70" class="bg-w">
+        <section id="home" class="bg-danger text-white py-5 mb-4 shadow-sm text-center">    
+            <div class="container">
+            <h1 class="display-4 fw-semibold">Welcome to My Portfolio</h1>
+            <p class="lead">Hi, I'm Fadhil Firoos, a passionate developer.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <content class="row gap-4 justify-content-center mb-5">
+                
+                <h2 class="text-center fw-bold mb-4">My Projects</h2>
+
+                <div class="card shadow-sm card-hover">
+                    <div style="overflow: hidden;"> 
+                        <img class="card-img-top" src="assets/img/project1.png" alt="Card image cap">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Harmony FTI</h5>
+                        <p class="card-text">Harmony FTI (Holistic Administration and Resource Management System) is an integrated information system designed to digitize and simplify resource management at the Faculty of Industrial Technology, ITERA.</p>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm card-hover">
+                    <div style="overflow: hidden;"> 
+                        <img class="card-img-top" src="assets/img/project2.png" alt="Card image cap">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Kocheng Loncat</h5>
+                        <p class="card-text">The game “Koceng Loncat” is a simple game that presents an exciting adventure from the perspective of a cat that can jump over obstacles. This game was developed using the Pygame library, which is a programming library in Python for creating 2D games.</p>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm card-hover">
+                    <div style="overflow: hidden;"> 
+                        <img class="card-img-top" src="assets/img/project3.png" alt="Card image cap">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Treasure Hunt</h5>
+                        <p class="card-text">This is an educational game that can be used by teachers or instructors, where teachers can customize quiz questions for each level. The game consists of four roles, namely police officer, detective, fisherman, and farmer, with each level having a different theme and concept.</p>
+                    </div>
+                </div>
+
+                
+                <div class="card shadow-sm card-hover">
+                    <div style="overflow: hidden;"> 
+                        <img class="card-img-top" src="assets/img/project4.png" alt="Card image cap">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Hicare</h5>
+                        <p class="card-text">HICARE is a mobile application for hydroponic farmers that detects lettuce diseases in real time using image classification technology. The application also provides care guidelines and prevention strategies to ensure crop quality is maintained.</p>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm card-hover">
+                    <div style="overflow: hidden;"> 
+                        <img class="card-img-top" src="assets/img/project5.png" alt="Card image cap">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Texas College Metro</h5>
+                        <p class="card-text">Texas College Metro is a web-based information system designed to provide information about the Texas College Metro English language training institution. It also features an online registration system.</p>
+                    </div>
+                </div>
+
+            </content>
+        </section>
+
+        <section id="about" class="container my-5">
+            <div class="p-4 bg-light rounded shadow-sm clearfix">
+                <h2 class="mb-3 fw-bold">About Me</h2>
+                
+                <img src="assets/img/my.png" alt="Fadhil Firoos" class="img-fluid float-start me-4 mb-2 rounded shadow-sm" style="width: 180px; height: auto; object-fit: cover;">
+                
+                <p>
+                    Detail-oriented <strong>Backend Developer</strong> and Informatics Engineer with a proven track record in building robust system architectures. Proficiency in Python, PHP (Laravel), and MySQL was demonstrated during my role at <em>PT. Badan Emas Indonesia</em> and through leading the backend logic for organizational projects like the KM ITERA Voting System.
+                </p>
+                <p>
+                    My strength lies in <strong>logical problem-solving</strong>—a skill I refined not only by developing monolithic architectures but also by teaching core algorithms and Object-Oriented Programming (OOP) to university students. I am eager to apply this deep understanding of logic and data structure to build scalable software solutions.
+                </p>
+            </div>
+        </section>
+
+        <footer class="bg-dark text-white text-center py-3">
+            <div class="container">
+                <p class="mb-0">&copy; 2024 Fadhil Firoos | Designed with ❤️ using Bootstrap</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
